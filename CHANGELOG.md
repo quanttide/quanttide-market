@@ -1,6 +1,7 @@
 # Changelog
 
 ## [Unreleased]
+- bump `apps/qtcloud-market`：许可证改为 Apache 2.0（原 CC BY 4.0）
 
 - `data/profile` 新增 `quanttide-academy/index.md`（实训基地教学实习模式的营销，自日志提炼）
 - `data/profile` 的 `quanttide-tech/index.md` 补 2026-11-03 日志增量（营销三部分、第二大脑优先级、渠道选型）
