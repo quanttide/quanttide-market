@@ -1,6 +1,7 @@
 # Changelog
 
 ## [Unreleased]
+- bump `apps/qtcloud-market`：`src/lite` 案例摊晒站上线（lite/v0.1.0，lite.market.cloud.quanttide.com）
 - bump `apps/qtcloud-market`：许可证改为 Apache 2.0（原 CC BY 4.0）
 
 - `data/profile` 新增 `quanttide-academy/index.md`（实训基地教学实习模式的营销，自日志提炼）
