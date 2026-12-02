@@ -1,6 +1,8 @@
 # Changelog
 
 ## [Unreleased]
+- bump `data/journal`：新增 2026-12-02 日志（官方教学视频链路与短视频发布原则，人名改写为角色）
+- bump `apps/qtcloud-market`：site/v0.1.0 对外展示站上线（market.cloud.quanttide.com）
 - bump `apps/qtcloud-market`：补 AGENTS / CONTRIBUTING，定位对齐 qtcloud 核心定位（隐性经验显性化、显性经验系统化）
 - bump `data/brochure`：新增 intro/index.md《为什么需要营销云》
 - bump `apps/qtcloud-market`：lite/v0.1.1——展示层级改为业务 > 画像、内容、渠道、活动
