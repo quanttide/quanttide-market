@@ -1,7 +1,7 @@
 # Changelog
 
 ## [Unreleased]
-- bump `data/report`：qtclass/index.md 新增 2026-12-02 进展（对比前一日）
+- bump `data/report`：qtclass/index.md 主题换成体系建设视角（已成体系/还没建成/补件/下一步）
 - bump `data/profile`：qtclass 四篇补 12-02 提炼（载体迁移、短视频生产纪律、档案生产线、两轮与动手），qtcloud 落位补实据
 - bump `data/journal`：新增 2026-12-02 日志（官方教学视频链路与短视频发布原则，人名改写为角色）
 - bump `apps/qtcloud-market`：site/v0.1.0 对外展示站上线（market.cloud.quanttide.com）
