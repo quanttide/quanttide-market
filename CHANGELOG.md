@@ -2,6 +2,7 @@
 
 ## [Unreleased]
 - bump `data/report`：qtclass/index.md 主题换成体系建设视角（已成体系/还没建成/补件/下一步）
+- bump `data/journal`：2026-12-02 续录晚间讨论（第二轮 demo、双件套格式、提示词链条即剧本）
 - bump `data/profile`：qtclass 四篇补 12-02 提炼（载体迁移、短视频生产纪律、档案生产线、两轮与动手），qtcloud 落位补实据
 - bump `data/journal`：新增 2026-12-02 日志（官方教学视频链路与短视频发布原则，人名改写为角色）
 - bump `apps/qtcloud-market`：site/v0.1.0 对外展示站上线（market.cloud.quanttide.com）
