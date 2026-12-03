@@ -2,6 +2,7 @@
 
 ## [Unreleased]
 - bump `data/report`：qtclass/index.md 主题换成体系建设视角（已成体系/还没建成/补件/下一步）
+- bump `data/history`：qtclass 三阶段工作历史与 README 分阶段规则
 - bump `data/report`：qtclass/index.md 晚间节补可复制性判断
 - bump `data/profile`：qtclass 三篇补 12-02 收尾提炼（百花齐放、先收敛再扩大、体系守得住）
 - bump `data/report`：qtclass/index.md 晚间节续记（发布开动、收敛顺序、百花齐放、素材同源）
