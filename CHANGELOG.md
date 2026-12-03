@@ -2,6 +2,7 @@
 
 ## [Unreleased]
 - bump `data/report`：qtclass/index.md 主题换成体系建设视角（已成体系/还没建成/补件/下一步）
+- bump `data/profile`：qtclass 三篇补 12-02 收尾提炼（百花齐放、先收敛再扩大、体系守得住）
 - bump `data/report`：qtclass/index.md 晚间节续记（发布开动、收敛顺序、百花齐放、素材同源）
 - bump `data/journal`：2026-12-02 续录 27 条（同批讨论）
 - bump `data/profile`：qtclass 三篇补 12-02 晚间提炼（链条即剧本、双件套格式、统一录制模板）
